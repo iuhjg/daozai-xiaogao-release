@@ -1,9 +1,9 @@
 {
-  "version": "xiaogaoV1.6.1",
-  "package": "Daozai-xiaogao-1.6.1-windows-x64.zip",
-  "size": 24838729,
-  "sha256": "ee83c8c467a64640c4b8f18c04b8658d0d0a7f5541dc53727e807918a04fe798",
-  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.6.1/Daozai-xiaogao-1.6.1-windows-x64.zip",
-  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.6.1",
-  "notes": "小高补丁版 1.6.1\n\n优化\n- 关于页「检查更新」失败时，不再笼统提示「更新信息格式异常」：网络或代理返回异常内容时会明确说明原因，并提供「打开发布页」入口。\n- 移除关于页与更新弹窗里的 Gitee 入口（小高补丁版只从本仓库获取更新）。\n- 更新检查超时从 5 秒放宽到 8 秒，网络稍慢时更容易成功。\n\n其余与 1.6.0 相同：新增无线接收器适配、CPU 与显卡功耗、逐小时天气、高刷交互、歌词样式与自动更新。保留点封面打开音乐软件、闹钟页、皮肤透明度、小高定制关于页；无插件、无感谢墙、无语言切换。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
+  "version": "xiaogaoV1.6.2",
+  "package": "Daozai-xiaogao-1.6.2-windows-x64.zip",
+  "size": 24861115,
+  "sha256": "92767caf9644f150b4af87bc87030df1087b7b1f150671e446f781ffba9880a6",
+  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.6.2/Daozai-xiaogao-1.6.2-windows-x64.zip",
+  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.6.2",
+  "notes": "小高补丁版 1.6.2\n\n修复\n- 关于页检查更新不再受 GitHub API 每小时次数限制：改为优先读取仓库静态版本清单，根本上避免「更新服务暂时限流」「更新信息格式异常」等报错。\n- 检查失败时的提示改为简短一行，并保留「打开发布页」入口。\n\n其余与 1.6.1 相同：无线接收器适配、CPU 与显卡功耗、逐小时天气、高刷交互、歌词样式与自动更新；保留点封面打开音乐软件、闹钟页、皮肤透明度、小高定制关于页；无插件、无感谢墙、无语言切换；只从本仓库获取更新。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
 }
