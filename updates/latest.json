@@ -1,9 +1,9 @@
 {
-  "version": "xiaogaoV1.6.5",
-  "package": "Daozai-xiaogao-1.6.5-windows-x64.zip",
-  "size": 24842013,
-  "sha256": "296870b03ebbab06589163ad31be35292ecfb0b77cc2333ff8410833b874fad2",
-  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.6.5/Daozai-xiaogao-1.6.5-windows-x64.zip",
-  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.6.5",
-  "notes": "小高补丁版 1.6.5\n\n修复\n- 修复版本清单里带 xiaogaoV 前缀的版本号无法识别、导致关于页提示「版本清单无效」的问题。\n- 版本解析现在同时兼容 xiaogaoV1.6.5、v1.6.5 与纯数字 1.6.5 三种写法。\n\n其余与 1.6.4 相同：检查更新只读仓库静态清单（三地址备份），不调用 GitHub API；无线接收器适配、CPU 与显卡功耗、逐小时天气、高刷交互、歌词样式与自动更新；保留点封面打开音乐软件、闹钟页、皮肤透明度、小高定制关于页；无插件、无感谢墙、无语言切换；只从本仓库获取更新。"
+  "version": "xiaogaoV1.7.0",
+  "package": "Daozai-xiaogao-1.7.0-windows-x64.zip",
+  "size": 24877225,
+  "sha256": "abf14492d23c5037897a2c4a8cfec1d50b4d8acaa1f0aa389e2a29732ae1d7ad",
+  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.7.0/Daozai-xiaogao-1.7.0-windows-x64.zip",
+  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.7.0",
+  "notes": "小高补丁版 1.7.0\n\n本次新增\n- 鼠标穿透：开启后按住快捷键（默认 Alt，可选 Ctrl/Shift/F1–F12）再点击，可操作岛仔下方的应用。\n- 全屏隐藏改进：同屏游戏全屏时岛仔自动隐藏，鼠标移到屏幕顶端也不会误展开。\n- 切页交互修复：翻页箭头锚点、底栏随页移动、滚轮切页与翻页热区更稳定。\n- 通知读取与事件日志注册的节奏优化。\n\n保留的小高定制\n- 点音乐页封面方块打开对应音乐软件；独立闹钟页；皮肤透明度调节。\n- 设置「关于」页保持小高定制样式；无插件功能、无感谢墙、无语言切换；只从本仓库获取更新。\n- 关于页检查更新走仓库静态清单（三地址备份），不依赖 GitHub API。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
 }
