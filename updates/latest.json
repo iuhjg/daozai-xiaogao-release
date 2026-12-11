@@ -1,9 +1,9 @@
 {
-  "version": "xiaogaoV1.7.0",
-  "package": "Daozai-xiaogao-1.7.0-windows-x64.zip",
-  "size": 24877225,
-  "sha256": "abf14492d23c5037897a2c4a8cfec1d50b4d8acaa1f0aa389e2a29732ae1d7ad",
-  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.7.0/Daozai-xiaogao-1.7.0-windows-x64.zip",
-  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.7.0",
-  "notes": "小高补丁版 1.7.0\n\n本次新增\n- 鼠标穿透：开启后按住快捷键（默认 Alt，可选 Ctrl/Shift/F1–F12）再点击，可操作岛仔下方的应用。\n- 全屏隐藏改进：同屏游戏全屏时岛仔自动隐藏，鼠标移到屏幕顶端也不会误展开。\n- 切页交互修复：翻页箭头锚点、底栏随页移动、滚轮切页与翻页热区更稳定。\n- 通知读取与事件日志注册的节奏优化。\n\n保留的小高定制\n- 点音乐页封面方块打开对应音乐软件；独立闹钟页；皮肤透明度调节。\n- 设置「关于」页保持小高定制样式；无插件功能、无感谢墙、无语言切换；只从本仓库获取更新。\n- 关于页检查更新走仓库静态清单（三地址备份），不依赖 GitHub API。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
+  "version": "xiaogaoV1.8.0",
+  "package": "Daozai-xiaogao-1.8.0-windows-x64.zip",
+  "size": 25159269,
+  "sha256": "bc82ca8a4db52dde62162de5d5646bb6f05061aa6c012384aacf31070b81eaa2",
+  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.8.0/Daozai-xiaogao-1.8.0-windows-x64.zip",
+  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.8.0",
+  "notes": "小高补丁版 1.8.0\n\n本次新增\n- 三款岛体皮肤：星雨、玻璃透镜、深海。\n- 待办页：布局更清晰、原位编辑更方便，支持 CalDAV 只读同步。\n- 岛仔全局快捷键：设置后一键呼出（默认关闭）。\n- 展开速度可调；优化无线设备电量协议与 MCP 支持。\n\n保留的小高定制\n- 点音乐页封面方块打开对应音乐软件；独立闹钟页；皮肤透明度调节（对新皮肤同样生效）。\n- 设置「关于」页保持小高定制样式；无插件功能、无感谢墙、无语言切换；只从本仓库获取更新。\n- 关于页检查更新走仓库静态清单（三地址备份），不依赖 GitHub API。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
 }
