@@ -1,9 +1,9 @@
 {
-  "version": "xiaogaoV1.8.0",
-  "package": "Daozai-xiaogao-1.8.0-windows-x64.zip",
-  "size": 25159269,
-  "sha256": "bc82ca8a4db52dde62162de5d5646bb6f05061aa6c012384aacf31070b81eaa2",
-  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.8.0/Daozai-xiaogao-1.8.0-windows-x64.zip",
-  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.8.0",
-  "notes": "小高补丁版 1.8.0\n\n本次新增\n- 三款岛体皮肤：星雨、玻璃透镜、深海。\n- 待办页：布局更清晰、原位编辑更方便，支持 CalDAV 只读同步。\n- 岛仔全局快捷键：设置后一键呼出（默认关闭）。\n- 展开速度可调；优化无线设备电量协议与 MCP 支持。\n\n保留的小高定制\n- 点音乐页封面方块打开对应音乐软件；独立闹钟页；皮肤透明度调节（对新皮肤同样生效）。\n- 设置「关于」页保持小高定制样式；无插件功能、无感谢墙、无语言切换；只从本仓库获取更新。\n- 关于页检查更新走仓库静态清单（三地址备份），不依赖 GitHub API。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
+  "version": "xiaogaoV1.9.0",
+  "package": "Daozai-xiaogao-1.9.0-windows-x64.zip",
+  "size": 25699013,
+  "sha256": "316b9faed1007b33fd658843a9469e309f1036b1152d2039e355ee3291da3e10",
+  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.9.0/Daozai-xiaogao-1.9.0-windows-x64.zip",
+  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.9.0",
+  "notes": "小高补丁版 1.9.0\n\n本次新增\n- 时光岛：拖动时间轴查看该时刻的天气、日程和待办，点「漫游」体验晴雨昼夜。设置里可选底部快捷入口。\n- 智能置物架：本机识别、待办预览与文字处理。\n- 宠物预览。\n\n保留的小高定制\n- 点音乐页封面方块打开对应音乐软件；独立闹钟页（时光岛顺延为第 13 个页面）；皮肤透明度调节。\n- 设置「关于」页保持小高定制样式；无插件功能、无感谢墙、无语言切换；只从本仓库获取更新。\n- 关于页检查更新走仓库静态清单（三地址备份），不依赖 GitHub API。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
 }
