@@ -1,9 +1,9 @@
 {
-  "version": "xiaogaoV1.11.0",
-  "package": "Daozai-xiaogao-1.11.0-windows-x64.zip",
-  "size": 26430499,
-  "sha256": "6bf942b3bccce293a4c1b084386aa4ba6c0fe33b389a42738a012bf2af12bef7",
-  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.11.0/Daozai-xiaogao-1.11.0-windows-x64.zip",
-  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.11.0",
-  "notes": "小高补丁版 1.11.0\n\n本次新增\n- 办公工作台（第 14 个页面）：把日程、待办、文件、剪贴板和消息放在一页，拖动待办、日程和消息即可安排时间；在设置里开启「工作台」后，可用一句话记待办（自动识别日期时间）、搜索内容和整理日报；支持演示保护（开会时自动开启）、下班提醒与下班时间等选项，开启后也可隐藏原来单独的功能页。\n- 一键入会：从日程提醒识别线上会议链接，点击即可入会；开会使用麦克风时自动收起消息提醒。\n- 动态皮肤：新增落雪、细雨两款动态皮肤。\n- 点击音乐封面可唤起对应的播放器。\n\n其他改动\n- 全屏游戏时隐藏的岛仔不再挡住鼠标点击。\n- 邮箱默认显示未读，支持打开网页版邮箱和按账号设置代理。\n- 修复任务栏按钮偶尔点不动、极简细线贴边容易误触。\n- 改进微信提醒唤起，QQ 未读提醒可单条关闭；修复点击频谱误切歌、暂停后歌词继续滚动。\n- 修复部分验证码复制失败、展开时看不到提醒。\n- 无线设备标明上次读取电量，改进部分蓝牙键盘电量显示。\n- 改进托盘恢复、提醒补发和兼容渲染下的毛玻璃显示。\n\n保留的小高定制\n- 独立闹钟页（现为第 12 页，时光岛第 13 页、工作台第 14 页）；皮肤透明度调节（对新皮肤同样生效）。\n- 设置「关于」页保持小高定制样式；无插件功能、无感谢墙、无语言切换；只从本仓库获取更新。\n- 关于页检查更新走仓库静态清单（三地址备份），不依赖 GitHub API。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
+  "version": "xiaogaoV1.11.2",
+  "package": "Daozai-xiaogao-1.11.2-windows-x64.zip",
+  "size": 26429185,
+  "sha256": "8c8b4c4e0fa5e9b96a3af33d77f9fd6ebd0a5e22ca2ff9b679830a9ac6365fe1",
+  "url": "https://github.com/iuhjg/daozai-xiaogao-release/releases/download/xiaogaoV1.11.2/Daozai-xiaogao-1.11.2-windows-x64.zip",
+  "page": "https://github.com/iuhjg/daozai-xiaogao-release/releases/tag/xiaogaoV1.11.2",
+  "notes": "小高补丁版 1.11.2\n\n修复\n- 恢复皮肤透明度调节：此前透明度滑块只存不生效，现在对所有皮肤（经典、奶油、毛玻璃、星雨、深海、落雪、细雨、玻璃透镜、流动）都生效。\n- 流畅度优化：岛体渐变网格改为共享顶点、减少重复着色计算，绘制开销降到约四分之一，展开、翻页与动画更顺滑。\n\n说明\n- 办公工作台开启后窗口画布比普通页面更大，叠加流动皮肤时绘制量会增加；本次优化对这一场景改善最明显。\n\n保留的小高定制\n- 独立闹钟页（第 12 页）；皮肤透明度调节；设置「关于」页保持小高定制样式；无插件功能、无感谢墙、无语言切换；只从本仓库获取更新。\n\n安装\n- 解压后运行 daozai.exe，无需安装；首次运行若被系统拦截请选择仍要运行。\n- 设置与记录会保留。"
 }
